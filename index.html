@@ -1,0 +1,186 @@
+<<<<<<< SEARCH
+@media(min-width:641px){
+ body{background:#EFF3F4}
+ header .header-in,main,.bottom-nav .in{max-width:430px!important}
+ main{margin-inline:auto!important;border-inline:1px solid var(--line)!important;background:#fff}
+ .sheet{max-width:430px!important}
+}
+</style>
+=======
+@media(min-width:641px){
+ body{background:#EFF3F4}
+ header .header-in,main,.bottom-nav .in{max-width:430px!important}
+ main{margin-inline:auto!important;border-inline:1px solid var(--line)!important;background:#fff}
+ .sheet{max-width:430px!important}
+}
+/* NEXT complete update: dark mode */
+html[data-theme="dark"]{color-scheme:dark;--bg:#000000;--card:#000000;--ink:#E7E9EA;--muted:#71767B;--line:#2F3336;--soft:#16181C}
+html[data-theme="dark"] body{background:#000;color:#E7E9EA}
+html[data-theme="dark"] header,html[data-theme="dark"] .bottom-nav,html[data-theme="dark"] .sheet,html[data-theme="dark"] .sheet-head,html[data-theme="dark"] .fs-head,html[data-theme="dark"] .comment-form,html[data-theme="dark"] .chat-form,html[data-theme="dark"] .auth-screen,html[data-theme="dark"] .auth-hero,html[data-theme="dark"] .post-sort{background:#000}
+html[data-theme="dark"] main,html[data-theme="dark"] .post,html[data-theme="dark"] .suggest-card,html[data-theme="dark"] .auth-card,html[data-theme="dark"] .menu-list,html[data-theme="dark"] .stats,html[data-theme="dark"] .tabs,html[data-theme="dark"] .chat-row,html[data-theme="dark"] .msg.other,html[data-theme="dark"] .switch-row,html[data-theme="dark"] .admin-row,html[data-theme="dark"] .clock-card,html[data-theme="dark"] .compact-clock,html[data-theme="dark"] .post-sort,html[data-theme="dark"] .db-card{background:#000;color:#E7E9EA;border-color:#2F3336}
+html[data-theme="dark"] .field input,html[data-theme="dark"] .field textarea,html[data-theme="dark"] .field select,html[data-theme="dark"] select.field-in,html[data-theme="dark"] .clock-controls select,html[data-theme="dark"] .clock-controls input[type="date"],html[data-theme="dark"] .clock-controls input[type="time"],html[data-theme="dark"] .seg button,html[data-theme="dark"] .chat-form input,html[data-theme="dark"] .comment-form input{background:#000;color:#E7E9EA;border-color:#2F3336}
+html[data-theme="dark"] .search-box{background:#16181C;border-color:transparent}
+html[data-theme="dark"] .search-box:focus-within{background:#000;border-color:#1D9BF0}
+html[data-theme="dark"] .btn-ghost,html[data-theme="dark"] .btn.following,html[data-theme="dark"] [data-follow-for].following{background:#000;color:#E7E9EA;border-color:#2F3336}
+html[data-theme="dark"] .btn-soft{background:#16181C;color:#E7E9EA}
+html[data-theme="dark"] [data-follow-for].btn-primary{background:#E7E9EA;color:#000}
+html[data-theme="dark"] .db-btn{background:#E7E9EA;color:#000}
+html[data-theme="dark"] .db-card p{color:#A7B3BC}
+html[data-theme="dark"] .db-card h3,html[data-theme="dark"] .pname,html[data-theme="dark"] .post-cap,html[data-theme="dark"] .logo,html[data-theme="dark"] .clock-time,html[data-theme="dark"] .cc-time{color:#E7E9EA}
+html[data-theme="dark"] .icon-btn{color:#E7E9EA}
+html[data-theme="dark"] .icon-btn:active{background:#16181C}
+html[data-theme="dark"] .logo-mark{background:#E7E9EA}
+html[data-theme="dark"] .logo-mark svg{color:#000}
+html[data-theme="dark"] .nav-btn.on{color:#fff}
+html[data-theme="dark"] .nav-btn.on svg{fill:#fff}
+html[data-theme="dark"] .tabs button.on,html[data-theme="dark"] .post-sort button.on{color:#fff}
+html[data-theme="dark"] .seg button.on{background:rgba(29,155,240,.12);color:#1D9BF0;border-color:#1D9BF0}
+html[data-theme="dark"] .invite-box,html[data-theme="dark"] .invite-link-val{background:#16181C;border-color:#2F3336;color:#E7E9EA}
+html[data-theme="dark"] .invite-banner{background:#0A1F33;border-color:#1D9BF0;color:#E7E9EA}
+html[data-theme="dark"] .auth-tabs{background:#16181C}
+html[data-theme="dark"] .auth-tabs button.on{background:#212328;color:#E7E9EA}
+html[data-theme="dark"] .db-count{background:#16181C}
+html[data-theme="dark"] .cal-selected{background:#16181C;color:#E7E9EA}
+html[data-theme="dark"] .empty .ic{background:#16181C;color:#1D9BF0}
+html[data-theme="dark"] .cc-date,html[data-theme="dark"] .tw-handle,html[data-theme="dark"] .tw-time,html[data-theme="dark"] .pmeta{color:#71767B}
+html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] select{color:#E7E9EA}
+html[data-theme="dark"] pre.sql{background:#07110E}
+</style>
+>>>>>>> REPLACE<<<<<<< SEARCH
+      <select class="lang-select" id="langSelect" aria-label="Language / اللغة / שפה"><option value="ar">العربية</option><option value="he">עברית</option><option value="en">English</option></select>
+=======
+      <select class="lang-select" id="langSelect" aria-label="Language / اللغة / שפה"><option value="ar">العربية</option><option value="he">עברית</option><option value="en">English</option></select>
+      <button class="icon-btn" data-action="toggle-theme" aria-label="الوضع الليلي" title="الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+>>>>>>> REPLACE<<<<<<< SEARCH
+function saveDB(){
+ _userMap=null; _postMap=null;
+ try{ localStorage.setItem(LS_KEY,JSON.stringify(DB)); }catch(e){}
+ try{ if(window.AndroidAPI&&AndroidAPI.writeAppFile) AndroidAPI.writeAppFile('wasel_db.json',JSON.stringify(DB)); }catch(e){}
+}
+=======
+function saveDB(){
+ _userMap=null; _postMap=null;
+ let text='';
+ try{ text=JSON.stringify(DB); }catch(e){ text=''; }
+ let saved=false;
+ try{ localStorage.setItem(LS_KEY,text); saved=true; }catch(e){}
+ try{ if(window.AndroidAPI&&AndroidAPI.writeAppFile){ if(AndroidAPI.writeAppFile('wasel_db.json',text)) saved=true; } }catch(e){}
+ if(!saved&&!window._nextSaveWarned){ window._nextSaveWarned=true; try{toast('تعذّر حفظ البيانات على هذا الجهاز — تحقق من مساحة التخزين');}catch(e){} }
+ if(saved) window._nextSaveWarned=false;
+}
+>>>>>>> REPLACE<<<<<<< SEARCH
+  +'<div class="db-counts">'+Object.keys(counts).map(k=>'<div class="db-count"><b>'+counts[k]+'</b><span>'+countLabels[k]+'</span></div>').join('')+'</div>'
+  +'<div class="db-btns">'
+  +'<button class="db-btn" data-action="view-sql">'+I.db+' عرض SQL المكتمل</button>'
+  +'<button class="db-btn" data-action="export-json">'+I.download+' تصدير JSON</button>'
+=======
+  +'<div class="banner amber" style="margin:12px 0">NEXT — الإصدار الكامل الجديد: وضع ليلي، استيراد وتصدير نسخة احتياطية JSON كاملة، وحفظ آمن للبيانات على هذا الجهاز.</div>'
+  +'<div class="db-counts">'+Object.keys(counts).map(k=>'<div class="db-count"><b>'+counts[k]+'</b><span>'+countLabels[k]+'</span></div>').join('')+'</div>'
+  +'<div class="db-btns">'
+  +'<button class="db-btn" data-action="view-sql">'+I.db+' عرض SQL المكتمل</button>'
+  +'<button class="db-btn" data-action="export-json">'+I.download+' تصدير JSON</button>'
+  +'<button class="db-btn" data-action="import-json">استيراد نسخة احتياطية JSON</button>'
+>>>>>>> REPLACE<<<<<<< SEARCH
+      +'<div class="field"><label>رمز FCM (جدول devices)</label><input type="text" dir="ltr" style="text-align:left" readonly value="'+esc(dev?dev.fcm_token:'—')+'"></div>'
+=======
+      +'<div class="field"><label>إصدار التطبيق والجهاز</label><input type="text" dir="ltr" style="text-align:left" readonly value="'+esc(nextAppInfoText())+'"></div>'
+      +'<div class="field"><label>رمز FCM (جدول devices)</label><input type="text" dir="ltr" style="text-align:left" readonly value="'+esc(dev?dev.fcm_token:'—')+'"></div>'
+>>>>>>> REPLACE<<<<<<< SEARCH
+ if(event==='mediaPicked'){
+=======
+ if(event==='filePicked'){
+   if(window._pendingImportCb&&d.callbackId&&d.callbackId!==window._pendingImportCb) return;
+   window._pendingImportCb=null;
+   if(d.success&&d.content){ try{ prepareImportBackup(decodeBase64Utf8(d.content)); }catch(err){ toast('تعذّرت قراءة ملف النسخة الاحتياطية'); } }
+   else if(d.error&&d.error!=='cancelled') toast('تعذّر اختيار ملف النسخة الاحتياطية: '+d.error);
+   return;
+ }
+ if(event==='mediaPicked'){
+>>>>>>> REPLACE<<<<<<< SEARCH
+  case 'tab': switchTab(el.dataset.tab); break;
+=======
+  case 'tab': switchTab(el.dataset.tab); break;
+  case 'toggle-theme': toggleTheme(); break;
+  case 'import-json': startImportBackup(); break;
+>>>>>>> REPLACE<<<<<<< SEARCH
+/* ================= Init ================= */
+=======
+/* ================= NEXT complete update: theme + backup import + app info ================= */
+function decodeBase64Utf8(b64){
+ const clean=String(b64||'').replace(/^data:[^,]*,/,'');
+ const bin=atob(clean);
+ const bytes=new Uint8Array(bin.length);
+ for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+ try{ return new TextDecoder('utf-8').decode(bytes); }catch(e){ return bin; }
+}
+function nextAppInfoText(){
+ try{
+  if(window.AndroidAPI&&typeof AndroidAPI.getAppInfo==='function'){
+   const info=JSON.parse(AndroidAPI.getAppInfo()||'{}');
+   const bits=[];
+   if(info.appName) bits.push(info.appName);
+   if(info.versionName) bits.push('v'+info.versionName+(info.versionCode?' ('+info.versionCode+')':''));
+   if(info.packageName) bits.push(info.packageName);
+   if(bits.length) return bits.join(' · ');
+  }
+ }catch(e){}
+ return 'NEXT — معاينة متصفح';
+}
+function applyTheme(mode){
+ const dark=mode==='dark';
+ document.documentElement.dataset.theme=dark?'dark':'light';
+ document.documentElement.style.colorScheme=dark?'dark':'light';
+ try{localStorage.setItem('next_theme_v1',dark?'dark':'light');}catch(e){}
+ try{const meta=document.querySelector('meta[name="theme-color"]'); if(meta) meta.setAttribute('content',dark?'#000000':'#FFFFFF');}catch(e){}
+ $$('[data-action="toggle-theme"]').forEach(function(b){ b.setAttribute('aria-label',dark?'الوضع الفاتح':'الوضع الليلي'); b.title=dark?'الوضع الفاتح':'الوضع الليلي'; });
+}
+function toggleTheme(){
+ const dark=document.documentElement.dataset.theme!=='dark';
+ applyTheme(dark?'dark':'light');
+ toast(dark?'فُعّل الوضع الليلي':'فُعّل الوضع الفاتح');
+ haptic(15);
+}
+function prepareImportBackup(text){
+ let parsed=null;
+ try{ parsed=JSON.parse(String(text||'')); }catch(e){ toast('ملف النسخة الاحتياطية غير صالح'); return; }
+ if(!parsed||!Array.isArray(parsed.users)||!Array.isArray(parsed.posts)){ toast('هذا الملف ليس نسخة احتياطية صالحة من NEXT'); return; }
+ window._pendingBackupParsed=parsed;
+ openConfirm('سيتم استيراد نسخة احتياطية تحتوي على '+parsed.users.length+' مستخدم و'+parsed.posts.length+' منشور، وستحل محل البيانات الحالية على هذا الجهاز. متابعة؟','استيراد النسخة الاحتياطية',function(){
+   const incoming=window._pendingBackupParsed; window._pendingBackupParsed=null; if(!incoming) return;
+   ['users','posts','post_media','comments','likes','follows','saves','stories','story_views','chats','messages','notifications','devices','otp_codes','hidden_by_me'].forEach(function(k){ if(!Array.isArray(incoming[k])) incoming[k]=[]; });
+   incoming.v=2;
+   purgeFakeAccounts(incoming);
+   DB=incoming;
+   DB.currentUserId=null;
+   saveDB(); sessionViewed.clear(); FEED_LIMIT=20;
+   showAuth();
+   toast('تم استيراد النسخة الاحتياطية — سجّل الدخول باسم المستخدم الآن');
+ });
+}
+function startImportBackup(){
+ let used=false;
+ try{
+  if(window.AndroidAPI&&typeof AndroidAPI.pickFile==='function'){
+   window._pendingImportCb='importBackup'+Date.now();
+   AndroidAPI.pickFile('application/json',window._pendingImportCb);
+   used=true;
+  }
+ }catch(e){ used=false; }
+ if(used) return;
+ const inp=document.createElement('input');
+ inp.type='file'; inp.accept='.json,application/json'; inp.multiple=false; inp.style.display='none';
+ document.body.appendChild(inp);
+ inp.addEventListener('cancel',function(){ inp.remove(); });
+ inp.onchange=function(){
+   inp.remove();
+   const f=inp.files&&inp.files[0]; if(!f) return;
+   const reader=new FileReader();
+   reader.onload=function(){ prepareImportBackup(String(reader.result||'')); };
+   reader.onerror=function(){ toast('تعذّرت قراءة ملف النسخة الاحتياطية'); };
+   reader.readAsText(f);
+ };
+ inp.click();
+}
+try{ applyTheme(localStorage.getItem('next_theme_v1')||'light'); }catch(e){ applyTheme('light'); }
+/* ================= Init ================= */
+>>>>>>> REPLACE
